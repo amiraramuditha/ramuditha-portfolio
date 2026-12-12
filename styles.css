@@ -1961,6 +1961,16 @@ main > .section { transform:skewY(var(--section-skew,0deg)); transform-origin:ce
 .is-pinned #home .social-row { margin-top:20px; }
 .is-pinned #home .hero-visual { max-height:100%; }
 .is-pinned #home .geo-scene { max-width:min(520px,calc(100vh - 220px)); }
+@media (min-width:851px) {
+  #home .hero-grid { grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:24px; }
+  #home .hero-visual { width:100%; height:100%; min-height:480px; }
+  #home .geo-scene { width:100%; max-width:none; height:100%; min-height:480px; max-height:620px; aspect-ratio:auto; }
+  .is-pinned #home .hero-grid { padding-right:24px; }
+  .is-pinned #home .hero-visual { min-height:0; }
+  .is-pinned #home .geo-scene { max-width:none; min-height:0; max-height:none; }
+  #home .profile-ring { min-height:0; aspect-ratio:auto; }
+  #home .profile-ring img { display:block; object-position:center; }
+}
 .is-pinned #home .scroll-indicator { display:none; }
 .is-pinned #projects { z-index:3; opacity:0; pointer-events:none; perspective:1400px; }
 .is-pinned #projects > .container { transform:scale(var(--project-scale,1)); transform-origin:center; }
