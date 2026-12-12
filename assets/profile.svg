@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#18d4bd"/></linearGradient></defs>
+<rect width="600" height="600" fill="#0d0a1d"/>
+<circle cx="300" cy="230" r="112" fill="url(#g)" opacity=".9"/>
+<circle cx="300" cy="230" r="96" fill="#d8c8bd"/>
+<path d="M221 223c15-88 145-100 161-7-28-21-54-30-83-27-28 3-51 14-78 34z" fill="#191325"/>
+<circle cx="265" cy="235" r="7" fill="#21182d"/><circle cx="336" cy="235" r="7" fill="#21182d"/>
+<path d="M268 277c22 17 46 17 65 0" fill="none" stroke="#9c655b" stroke-width="7" stroke-linecap="round"/>
+<path d="M115 600c19-156 94-233 185-233s166 77 185 233" fill="url(#g)"/>
+<text x="300" y="552" fill="#fff" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700">YOUR PHOTO</text>
+</svg>
