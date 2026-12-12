@@ -1915,7 +1915,7 @@ h1,h2,h3,h4,.brand { font-family:"Archivo",sans-serif; font-weight:800; letter-s
 .hero-copy h2 { color:var(--primary); font-size:clamp(1.1rem,2vw,1.6rem); min-height:2.5em; }
 .hero-description { font-size:.9rem; max-width:470px; }
 .hero-actions { gap:10px; flex-wrap:wrap; }.button { border-radius:30px; font-size:.8rem; }.button-primary { background:linear-gradient(120deg,var(--primary),var(--primary-2)); color:#fff; }.button-dark,.button-outline { background:transparent; color:var(--text); border:1px solid #ffffff30; }
-.geo-scene { width:100%; max-width:440px; margin:auto; aspect-ratio:1; }.geo-square,.floating-dot { display:none; }
+.geo-scene { width:100%; max-width:520px; margin:auto; aspect-ratio:1; }.geo-square,.floating-dot { display:none; }
 .profile-ring { width:100%; height:100%; border-radius:30px 30px 130px 30px; padding:4px; background:linear-gradient(150deg,#ff1f4b,#ff1f4b05 65%); box-shadow:0 0 90px #ff1f4b33; animation:none; }
 .profile-ring img { width:100%; height:100%; object-fit:cover; border-radius:inherit; background:#160c12; }
 .section { perspective:1200px; }.section-soft { background:transparent; border:0; }
@@ -1960,7 +1960,7 @@ main > .section { transform:skewY(var(--section-skew,0deg)); transform-origin:ce
 .is-pinned #home .hero-copy h2 { min-height:2em; margin-top:12px; }
 .is-pinned #home .social-row { margin-top:20px; }
 .is-pinned #home .hero-visual { max-height:100%; }
-.is-pinned #home .geo-scene { max-width:min(420px,42vh); }
+.is-pinned #home .geo-scene { max-width:min(520px,calc(100vh - 220px)); }
 .is-pinned #home .scroll-indicator { display:none; }
 .is-pinned #projects { z-index:3; opacity:0; pointer-events:none; perspective:1400px; }
 .is-pinned #projects > .container { transform:scale(var(--project-scale,1)); transform-origin:center; }
